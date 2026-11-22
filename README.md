@@ -44,6 +44,19 @@ Heat out and electricity out are different products: the heat store serves a fur
 ![Savings by case](figures/savings_by_case.png)
 ![Storage cost](figures/storage_cost.png)
 
+## Transfer to other industrial duties (`src/furnaceflex/transfer.py`, `results/transfer_28_days.csv`)
+
+The same micro-grid and day-ahead MPC with three other thermal processes whose parameters are **assumed** (aluminium holding furnace on three shifts, heat treatment line on one shift, ceramic kiln on two shifts; windows 60, 50 and 100 K, thermal mass 0.03 to 0.06 MWh per K, rating 2.5 to 4 MW). 28 days from 1 February 2017, with forecasts and with perfect forecasts; the annual demand charge of 100 EUR per kW is applied once to the peak of the window, as in the sensitivities above. Columns: energy cost saving of the thermal window and of the window plus a 2-hour production shift (percent of the inflexible energy cost, with forecasts); peak import of the inflexible plant and of the flexible plant with forecasts (MW, rounded); change of the demand charge with forecasts and with perfect forecasts (thousand EUR, plus is dearer).
+
+| Duty | Energy saving, window / window + shift (%) | Peak (MW) | Demand charge, forecasts | Demand charge, perfect forecasts |
+|---|---|---|---|---|
+| reheating furnace (base) | 2.3 / 3.5 | 6 to 7 | +85 | -34 |
+| aluminium holding furnace, three shifts on weekdays | 1.1 / 1.9 | 4 to 4 | +49 | -75 |
+| heat treatment line, one shift | 1.5 / 2.7 | 4 to 5 | +90 | -30 |
+| ceramic kiln, two shifts | 2.0 / 3.3 | 5 to 6 | +68 | -33 |
+
+Reading: in all four duties the energy saving is positive (1.9 to 3.5% with the 2-hour shift), the demand charge rises with forecasts because the forecast error lands on top of a plan that fills the window in cheap hours (the peak rises by 0.5 to 1 MW), and with perfect forecasts it falls. So the finding of the furnace transfers to these duties; it is a statement about the structure of the problem, not about any plant. Production flexibility adds 0.8 to 1.2 points of energy saving on top of the thermal window, as in the year run of the furnace (1.0 point), so that ranking transfers too on this window. All parameters of the three duties are assumptions without a source; no plant of these industries was measured.
+
 ## Limits
 - Everything about the furnace and the storage is assumed. Specific energy of reheating, about 1.0 to 2.2 GJ per tonne in the open literature, is only the order of magnitude behind the 3 MW of product heat; it was not checked against the papers' tables. There is no validation at a plant and no transfer to another industry.
 - The site data are one small factory in 2016-2017, scaled; prices are those years' (the 2022 price level is not represented). ERA5 stands in for a weather forecast, so the weather forecasts are optimistic.

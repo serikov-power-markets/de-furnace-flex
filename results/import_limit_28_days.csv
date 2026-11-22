@@ -1,0 +1,7 @@
+case,error
+import_limit=5.5 none,LP failed: The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
+import_limit=5.5 thermal+shift2,LP failed: The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
+import_limit=5.0 none,LP failed: The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
+import_limit=5.0 thermal+shift2,LP failed: The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
+import_limit=4.5 none,LP failed: The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
+import_limit=4.5 thermal+shift2,LP failed: The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)

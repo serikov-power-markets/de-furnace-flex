@@ -1,0 +1,6 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+results/*.log
+data/raw/catalogue_text.txt
+data/raw/dea/dea_energy_storage_catalogue.pdf

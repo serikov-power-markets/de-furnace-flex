@@ -1,0 +1,13 @@
+item,value,source,status
+Furnace electric rating,5 MW,assumed,assumption
+Charge temperature window,1150-1250 C,assumed,assumption
+Heat capacity following the temperature,0.08 MWh/K,assumed,assumption
+Loss coefficient,0.00062 MW/K (about 0.7 MW at 1150 C),assumed,assumption
+Useful heat to product while producing,3.0 MW (maximum 4.5 MW),assumed; order of magnitude from reheating-furnace specific energy of about 1.0 to 2.2 GJ per tonne found in open literature (UCL furnace optimisation paper; TERI rolling mill study) - not checked against those papers' tables,assumption
+Production schedule,weekdays 06:00-22:00,assumed,assumption
+Site load shape and PV profile,Konstanz factory metered 2016-2017 (OPSD household_data industrial3) scaled x10 and to 2 MWp,de-site-energy-management,open data scaled
+Day-ahead prices,DE-AT-LU 2016-2017 (SMARD via energy-charts),de-site-energy-management,open data
+Tariff,import adder 0.15 EUR/kWh; demand charge 100 EUR/kW-year,as in de-site-energy-management,assumption
+Forecasts,gradient boosting with ERA5 weather,de-site-energy-management cached forecasts,computed
+Molten-salt Carnot battery round trip 30% and hot rock 10%; hot rock cost 1/7 of molten salt per MWh,Danish Energy Agency technology brief on Carnot batteries and high temperature storage (Feb 2025; data/raw/dea),published,used as stated
+Other storage parameters (Li-ion; hydrogen; supercapacitor; molten-iron heat store),see src/furnaceflex/storage.py,assumed order of magnitude,assumption

@@ -72,3 +72,5 @@ python -c "from furnaceflex.run import floor_cases, limit_cases; floor_cases(); 
 python -m furnaceflex.figures
 pytest
 ```
+
+Code: MIT licence. Data keep the licences of their sources.
